@@ -7,9 +7,13 @@ interface SiteHeaderProps {
 
 export function SiteHeader({ brand }: SiteHeaderProps) {
   return (
-    <header className="siteHead">
-      <div className="container siteHeadInner">
-        <a className="brand" href="#main" aria-label={brand.ariaLabel}>
+    <header className="sticky top-0 z-20 border-b border-header-border bg-header backdrop-blur-[14px]">
+      <div className="page-container flex min-h-[52px] items-center justify-between">
+        <a
+          className="font-mono text-meta font-medium tracking-[0.14em] text-muted transition-colors duration-150 ease-[ease] hover:text-foreground"
+          href="#main"
+          aria-label={brand.ariaLabel}
+        >
           {brand.initials}
         </a>
         <ThemeToggle />

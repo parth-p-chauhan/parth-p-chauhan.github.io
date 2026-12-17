@@ -1,14 +1,12 @@
 import { useTheme } from "@/hooks/useTheme";
 
-import styles from "./ThemeToggle.module.css";
-
 export function ThemeToggle() {
   const { theme, toggle } = useTheme();
   const isDark = theme === "dark";
 
   return (
     <button
-      className={styles.toggle}
+      className="-mr-2.5 grid size-11 cursor-pointer place-items-center rounded-full border border-transparent bg-transparent p-0 text-muted transition-colors duration-150 ease-[ease] hover:border-border hover:bg-foreground-soft hover:text-foreground active:translate-y-px"
       type="button"
       aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
       aria-pressed={isDark}
@@ -16,7 +14,7 @@ export function ThemeToggle() {
       onClick={toggle}
     >
       <svg
-        className={styles.iconMoon}
+        className="size-[17px] dark:hidden"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
@@ -28,7 +26,7 @@ export function ThemeToggle() {
         <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
       </svg>
       <svg
-        className={styles.iconSun}
+        className="hidden size-[17px] dark:block"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"

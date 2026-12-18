@@ -46,8 +46,7 @@ viewport, while changing any copy is a content-file edit only.
 
 - Next.js 16.4.2, **Pages Router** (`src/pages`), React 19.3, TypeScript strict
 - pnpm 12.8.1; Node 22 in CI
-- Tailwind CSS v4 utilities for components, with design tokens and base styles
-  in `src/styles/globals.css`
+- Global CSS custom properties for tokens + CSS Modules for components
 - Static export (`output: "export"`); no runtime data fetching
 - oxlint + oxfmt; no test framework currently
 
@@ -219,13 +218,13 @@ Alex Mercer must never be used, even temporarily.
 ```
 content/                 → editable site content
 public/                  → résumé, social image, favicon
-src/components/          → presentational sections styled with Tailwind utilities
+src/components/          → presentational sections, colocated CSS Modules
 src/hooks/               → useTheme, useReveal
 src/lib/content.ts       → content types, loading, validation
 src/pages/_app.tsx       → global CSS and app shell
 src/pages/_document.tsx  → lang, theme bootstrap script
 src/pages/index.tsx      → page composition + getStaticProps
-src/styles/globals.css   → Tailwind import, tokens, base elements, behavior CSS
+src/styles/globals.css   → tokens, reset, base elements
 ```
 
 Components:

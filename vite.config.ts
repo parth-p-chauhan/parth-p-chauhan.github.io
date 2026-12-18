@@ -9,9 +9,6 @@ export default defineConfig({
     trailingComma: "all",
     arrowParens: "always",
     sortImports: true,
-    sortTailwindcss: {
-      stylesheet: "./src/styles/globals.css",
-    },
     ignorePatterns: [".agents/**", "skills-lock.json"],
   },
   lint: {
